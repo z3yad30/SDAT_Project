@@ -1,0 +1,77 @@
+name,type,x_coord,y_coord,linked_room
+Door - Workshop,Door,5.0,32.35,Workshop
+Door - Tech Office,Door,5.0,29.15,Tech Office
+Door - Video Editing Suite,Door,5.0,26.5,Video Editing Suite
+Door - RF Staff A,Door,5.0,23.85,RF Staff A
+Door - Film Library,Door,8.3,31.7,Film Library
+Door - Film Viewing,Door,8.3,27.85,Film Viewing
+Door - Comp Lab and Copier,Door,8.3,25.5,Comp Lab and Copier
+Door - Storage 2.1,Door,8.3,23.75,Storage 2.1
+Door - Masters North,Door,5.8,19.75,Masters North
+Door - Masters South,Door,4.21,15.3,Masters South
+Door - Sprinkler Room,Door,5.8,9.1,Sprinkler Room
+Door - PhD Office 6.3,Door,5.8,5.15,PhD Office 6.3
+Entry - Elevator A,Stair Entry,11.0,18.0,Elevator A
+Door - RF Staff B,Door,18.0,18.0,RF Staff B
+Door - Equipment Lending,Door,12.65,14.5,Equipment Lending
+Door - Active Learning Space,Door,17.0,12.0,Active Learning Space
+Door - Classroom 2.3,Door,19.5,12.0,Classroom 2.3
+Door - Caretaker Storage,Door,25.0,15.3,Caretaker Storage
+Door - ITS Block 1.6/1.8,Door,30.75,14.5,ITS Block 1.6/1.8
+Door - ITS 1.11,Door,22.25,18.2,ITS 1.11
+Entry - Central Stair,Stair Entry,30.0,18.5,Central Stair
+Door - BF Female WR,Door,35.0,18.2,BF Female WR
+Door - BF Male WR,Door,40.0,18.2,BF Male WR
+Door - Vending,Door,44.4,18.2,Vending
+Door - Student Commons 8.4,Door,36.6,15.5,Student Commons 8.4
+Door - Classroom 2.8,Door,44.1,15.5,Classroom 2.8
+Door - Writing Lab,Door,53.6,15.2,Writing Lab
+Door - Student Commons 8.10,Door,60.9,15.3,Student Commons 8.10
+Entry - Elevator B,Stair Entry,64.5,12.94,Elevator B
+Entry - East Stair,Stair Entry,65.0,19.2,East Stair
+Door - Female WR East,Door,59.75,18.2,Female WR East
+Door - Male WR East,Door,62.4,18.2,Male WR East
+Door - Film Screening Room 1,Door,71.15,14.5,Film Screening Room 1
+Door - Film Screening Room 2,Door,85.5,18.75,Film Screening Room 2
+Door - Masters 4.4 West,Door,71.65,12.7,Masters 4.4 West
+Door - Masters 4.4 East,Door,79.65,12.7,Masters 4.4 East
+Door - Masters 4.4 SE,Door,86.5,8.7,Masters 4.4 SE
+Door - Faculty Offices SW,Door,86.5,4.0,Faculty Offices SW
+Door - Faculty Offices SE,Door,88.2,6.25,Faculty Offices SE
+Door - Receiving,Door,86.3,24.75,Receiving
+Door - Office 1.4,Door,86.3,20.9,Office 1.4
+Door - High Voltage,Door,88.9,13.8,High Voltage
+Entry - East Entry Stair,Stair Entry,94.07,14.2,East Entry Stair
+Door - Masters 5.4 NW,Door,52.3,38.5,Masters 5.4 NW
+Door - Faculty Office 5.2 A,Door,53.85,38.8,Faculty Office 5.2 A
+Door - Faculty Office 5.2 B,Door,56.25,38.8,Faculty Office 5.2 B
+Door - Faculty Office 5.2 C,Door,58.85,38.8,Faculty Office 5.2 C
+Entry - North Stair,Stair Entry,63.0,41.58,North Stair
+Door - Office 5.1,Door,63.0,39.14,Office 5.1
+Door - Masters 5.4 NE,Door,62.0,37.8,Masters 5.4 NE
+Door - Female WR North,Door,52.5,36.55,Female WR North
+Door - Male WR North,Door,56.5,37.6,Male WR North
+Entry - Elevator C,Stair Entry,49.0,36.2,Elevator C
+Door - Faculty Office 5.2 West,Door,52.0,32.75,Faculty Office 5.2 West
+Door - PhD 5.3 W1,Door,52.0,29.25,PhD 5.3 W1
+Door - PhD 5.3 W2,Door,52.0,23.0,PhD 5.3 W2
+Door - PhD 5.3 E1,Door,52.8,32.25,PhD 5.3 E1
+Door - PhD 5.3 E2,Door,52.8,27.55,PhD 5.3 E2
+Door - PhD 5.3 E3,Door,52.8,22.75,PhD 5.3 E3
+Door - PhD 5.3 E4,Door,55.5,18.2,PhD 5.3 E4
+Main Entry East,Entrance,95.8,13.2,
+BF Entry North-West,Entrance,7.6,36.2,
+BF Entry South,Entrance,64.8,9.8,
+Exit Only North,Entrance,61.4,43.6,
+Tunnel Access,Entrance,0.5,16.0,
+Junction West Hall,Junction,6.6,15.0,
+Junction West Hall Corner,Junction,19.2,15.0,
+Junction Main Corridor Corner,Junction,19.2,16.9,
+Junction North Wing,Junction,52.3,16.9,
+Junction North Wing Corner,Junction,52.3,38.2,
+Junction North Upper End,Junction,63.0,38.2,
+Junction East Connector,Junction,65.2,16.9,
+Junction East Corridor,Junction,65.2,13.6,
+Junction East Service,Junction,85.8,13.6,
+Junction SE Wing,Junction,87.5,13.6,
+Junction West Wing Top,Junction,6.6,34.0,
