@@ -1,0 +1,36 @@
+# SDAT Project - Python dependencies for Phase 1 and Phase 2
+#
+# Every library below is imported by phase1/indoor_map.ipynb,
+# phase2/indoor_gis.ipynb or phase2/sdat/*.py. Versions are pinned to the
+# environment the notebooks were last run in: the first cell of
+# phase2/indoor_gis.ipynb prints geopandas 1.1.4, rasterio 1.4.4 and
+# numpy 2.2.6, and the rest are the versions that resolved next to them.
+#
+# GDAL, PROJ and GEOS are not listed: the geopandas, rasterio and pyproj
+# wheels contain them. See "Install dependencies" in README.md for the
+# cases where a system GDAL is needed.
+
+# vector data model and geometry
+geopandas==1.1.4
+shapely==2.1.2
+pyproj==3.7.1
+affine==3.0.1
+
+# raster data model
+rasterio==1.4.4
+
+# arrays, tables, statistics
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.3
+
+# the walkable network
+networkx==3.4.2
+
+# figures and the interactive map
+matplotlib==3.10.9
+folium==0.20.0
+
+# running the notebooks (not imported by the project code)
+notebook==7.6.6
+nbconvert==7.17.2

@@ -15,3 +15,8 @@ __pycache__/
 # --- scratch ---
 *.log
 .env
+
+# --- the Phase 2 report PDF is the one file inside report/ that is committed ---
+!phase2/report/
+phase2/report/*
+!phase2/report/Phase2_Report_Zeyad_Refaey.pdf

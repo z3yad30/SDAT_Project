@@ -17,6 +17,39 @@ digitising into a georeferenced, checked, exportable indoor GIS, following chapt
 └── README.md
 ```
 
+## Install dependencies
+
+Python 3.10 or newer. All commands are `cmd`, run from the repository root:
+
+```bat
+py -3 -m venv .venv
+.venv\Scripts\activate
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+```
+
+`requirements.txt` pins every library that Phase 1 and Phase 2 import, at the
+versions the notebooks were last run with (the first cell of
+`phase2/indoor_gis.ipynb` prints the three that matter most: geopandas 1.1.4,
+rasterio 1.4.4, numpy 2.2.6).
+
+**System-level packages.** `geopandas`, `rasterio` and `pyproj` install as wheels
+that already contain GDAL, PROJ and GEOS, so a normal `pip install` on Windows needs
+no separate GDAL install, no `PATH` edit and no OSGeo4W. A system GDAL is only needed
+when you build those packages from source, or when you would rather use conda:
+
+```bat
+conda install -c conda-forge geopandas rasterio pyproj
+```
+
+On Linux, where wheels are not always published, install the system libraries first:
+
+```bash
+sudo apt-get install gdal-bin libgdal-dev libproj-dev libgeos-dev
+```
+
+**Then run the notebooks** - see "How to run" under Phase 2 below.
+
 ## Phase 1 — the assignment (unchanged)
 
 | File | What it is |
@@ -68,13 +101,14 @@ coordinates as WKT, plus `department_legend.csv` for the department names.
 
 ### How to run
 
-```bash
+With the environment from "Install dependencies" active:
+
+```bat
 cd phase2
-pip install geopandas shapely pyproj rasterio matplotlib pandas numpy scipy folium
 jupyter nbconvert --to notebook --execute --inplace indoor_gis.ipynb
 ```
 
-or open the notebook and use Kernel → Restart & Run All. It reads only
+or open `indoor_gis.ipynb` and use Kernel → Restart & Run All. It reads only
 `data/*.csv` and `../phase1/first_floorplan_l.png`, and writes `data/` and `maps/`.
 It needs no network: the OSM extract is cached in `data/osm_buildings.geojson`
 (set `LIVE_OSM = True` in section 5 to refetch with OSMnx).
