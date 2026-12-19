@@ -1,0 +1,17 @@
+name,type,px,py
+Main Entry East,Entrance,1028,518
+BF Entry North-West,Entrance,146,288
+BF Entry South,Entrance,718,552
+Exit Only North,Entrance,684,214
+Tunnel Access,Entrance,75,490
+Junction West Hall,Junction,136,500
+Junction West Hall Corner,Junction,262,500
+Junction Main Corridor Corner,Junction,262,481
+Junction North Wing,Junction,593,481
+Junction North Wing Corner,Junction,593,268
+Junction North Upper End,Junction,700,268
+Junction East Connector,Junction,722,481
+Junction East Corridor,Junction,722,514
+Junction East Service,Junction,928,514
+Junction SE Wing,Junction,945,514
+Junction West Wing Top,Junction,136,310

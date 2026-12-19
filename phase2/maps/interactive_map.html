@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_62e4f79298861ebaa5e2fd95dada2e6a {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    
+                    <style>
+                        .foliumtooltip {
+                            
+                        }
+                       .foliumtooltip table{
+                            margin: auto;
+                        }
+                        .foliumtooltip tr{
+                            text-align: left;
+                        }
+                        .foliumtooltip th{
+                            padding: 2px; padding-right: 8px;
+                        }
+                    </style>
+            
+    
+                    <style>
+                        .foliumpopup {
+                            margin: auto;
+                        }
+                       .foliumpopup table{
+                            margin: auto;
+                        }
+                        .foliumpopup tr{
+                            text-align: left;
+                        }
+                        .foliumpopup th{
+                            padding: 2px; padding-right: 8px;
+                        }
+                    </style>
+            
+    
+                    <style>
+                        .foliumtooltip {
+                            
+                        }
+                       .foliumtooltip table{
+                            margin: auto;
+                        }
+                        .foliumtooltip tr{
+                            text-align: left;
+                        }
+                        .foliumtooltip th{
+                            padding: 2px; padding-right: 8px;
+                        }
+                    </style>
+            
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_62e4f79298861ebaa5e2fd95dada2e6a" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_62e4f79298861ebaa5e2fd95dada2e6a = L.map(
+                "map_62e4f79298861ebaa5e2fd95dada2e6a",
+                {
+                    center: [43.0085963, -81.2732633],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 19,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_f0a4cb7c7a32a594c009e98b0a4a0f96 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_f0a4cb7c7a32a594c009e98b0a4a0f96.addTo(map_62e4f79298861ebaa5e2fd95dada2e6a);
+        
+    
+        function geo_json_fcf32bdc05a568260b081bcb4a2b0c86_styler(feature) {
+            switch(feature.id) {
+                default:
+                    return {"color": "#c0392b", "fillColor": "#c0392b", "fillOpacity": 0.05, "weight": 2};
+            }
+        }
+
+        function geo_json_fcf32bdc05a568260b081bcb4a2b0c86_onEachFeature(feature, layer) {
+
+            layer.on({
+            });
+        };
+        var geo_json_fcf32bdc05a568260b081bcb4a2b0c86 = L.geoJson(null, {
+                onEachFeature: geo_json_fcf32bdc05a568260b081bcb4a2b0c86_onEachFeature,
+            
+                style: geo_json_fcf32bdc05a568260b081bcb4a2b0c86_styler,
+            ...{
+}
+        });
+
+        function geo_json_fcf32bdc05a568260b081bcb4a2b0c86_add (data) {
+            geo_json_fcf32bdc05a568260b081bcb4a2b0c86
+                .addData(data);
+        }
+            geo_json_fcf32bdc05a568260b081bcb4a2b0c86_add({"bbox": [-81.273637, 43.0081077, -81.2728929, 43.009126], "features": [{"bbox": [-81.273637, 43.0081077, -81.2728929, 43.009126], "geometry": {"coordinates": [[[-81.2732114, 43.00911159999999], [-81.2732895, 43.00881290000001], [-81.2732751, 43.0088107], [-81.2732927, 43.0087449], [-81.27347630000001, 43.00876890000001], [-81.2734599, 43.008858], [-81.2735836, 43.008874600000006], [-81.273637, 43.0086639], [-81.2733264, 43.0086195], [-81.2734149, 43.00826690000001], [-81.2735909, 43.0082927], [-81.2736215, 43.0081717], [-81.2733615, 43.0081337], [-81.2731531, 43.0081077], [-81.2730959, 43.0083769], [-81.2730548, 43.00837419999999], [-81.2730461, 43.0084068], [-81.273037, 43.0084409], [-81.2731652, 43.008459200000004], [-81.2731193, 43.0086268], [-81.2730292, 43.0086142], [-81.2730079, 43.008706700000005], [-81.2731259, 43.00872199999999], [-81.2731051, 43.0088059], [-81.2731022, 43.00881770000001], [-81.2730716, 43.00881360000001], [-81.2730277, 43.008979399999994], [-81.2729179, 43.0089666], [-81.2728929, 43.0090702], [-81.2730079, 43.0090834], [-81.2730025, 43.009106], [-81.2731434, 43.009126], [-81.2731489, 43.0091026], [-81.2732114, 43.00911159999999]]], "type": "Polygon"}, "id": "0", "properties": {"name": "University College (OSM way 118764092)"}, "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+            geo_json_fcf32bdc05a568260b081bcb4a2b0c86.addTo(map_62e4f79298861ebaa5e2fd95dada2e6a);
+        
+    
+        function geo_json_d1bb3fca33b8171125d7566559803297_styler(feature) {
+            switch(feature.id) {
+                default:
+                    return {"color": "#555555", "fillColor": "#f6d55c", "fillOpacity": 0.55, "weight": 0.6};
+            }
+        }
+
+        function geo_json_d1bb3fca33b8171125d7566559803297_onEachFeature(feature, layer) {
+
+            layer.on({
+            });
+        };
+        var geo_json_d1bb3fca33b8171125d7566559803297 = L.geoJson(null, {
+                onEachFeature: geo_json_d1bb3fca33b8171125d7566559803297_onEachFeature,
+            
+                style: geo_json_d1bb3fca33b8171125d7566559803297_styler,
+            ...{
+}
+        });
+
+        function geo_json_d1bb3fca33b8171125d7566559803297_add (data) {
+            geo_json_d1bb3fca33b8171125d7566559803297
+                .addData(data);
+        }
+            geo_json_d1bb3fca33b8171125d7566559803297_add({"bbox": [-81.27363178016104, 43.008111045222584, -81.2728989381559, 43.009129740295556], "features": [{"bbox": [-81.27361019851067, 43.0081603734221, -81.27354762219598, 43.00820454525464], "geometry": {"coordinates": [[[-81.27361019851067, 43.00816731339108], [-81.27360125328545, 43.00820454525464], [-81.27354762219598, 43.00819760528152], [-81.27355656745259, 43.0081603734221], [-81.27361019851067, 43.00816731339108]]], "type": "Polygon"}, "id": "0", "properties": {"area_m2": 18.65, "category": "Room", "code": "7.2", "is_corridor": false, "name": "Workshop", "zone": "Tech Services"}, "type": "Feature"}, {"bbox": [-81.27355656745259, 43.008155309104545, -81.27350848600318, 43.00819760528152], "geometry": {"coordinates": [[[-81.27355656745259, 43.0081603734221], [-81.27354762219598, 43.00819760528152], [-81.27350848600318, 43.008192540960934], [-81.27351743128268, 43.008155309104545], [-81.27355656745259, 43.0081603734221]]], "type": "Polygon"}, "id": "1", "properties": {"area_m2": 13.61, "category": "Room", "code": "7.5", "is_corridor": false, "name": "Tech Office", "zone": "Tech Services"}, "type": "Feature"}, {"bbox": [-81.27351743128268, 43.00815043234166, -81.27347079930509, 43.008192540960934], "geometry": {"coordinates": [[[-81.27351743128268, 43.008155309104545], [-81.27350848600318, 43.008192540960934], [-81.27347079930509, 43.00818766419514], [-81.27347974460665, 43.00815043234166], [-81.27351743128268, 43.008155309104545]]], "type": "Polygon"}, "id": "2", "properties": {"area_m2": 13.1, "category": "Room", "code": "7.3", "is_corridor": false, "name": "Video Editing Suite", "zone": "Tech Services"}, "type": "Feature"}, {"bbox": [-81.27347974460665, 43.00814536799783, -81.2734316631249, 43.00818766419514], "geometry": {"coordinates": [[[-81.27347974460665, 43.00815043234166], [-81.27347079930509, 43.00818766419514], [-81.2734316631249, 43.00818259984829], [-81.27344060844936, 43.00814536799783], [-81.27347974460665, 43.00815043234166]]], "type": "Polygon"}, "id": "3", "properties": {"area_m2": 13.61, "category": "Room", "code": "7.1", "is_corridor": false, "name": "RF Staff A", "zone": "Tech Services"}, "type": "Feature"}, {"bbox": [-81.27359281920606, 43.00823027122898, -81.27350705457671, 43.00829496549082], "geometry": {"coordinates": [[[-81.27359281920606, 43.00823964958229], [-81.27357952912206, 43.00829496549082], [-81.27350705457671, 43.00828558712918], [-81.2735203447237, 43.00823027122898], [-81.27359281920606, 43.00823964958229]]], "type": "Polygon"}, "id": "4", "properties": {"area_m2": 37.44, "category": "Room", "code": "7.4", "is_corridor": false, "name": "Film Library", "zone": "Tech Services"}, "type": "Feature"}, {"bbox": [-81.2735203447237, 43.0082252068991, -81.27346791833139, 43.00828558712918], "geometry": {"coordinates": [[[-81.2735203447237, 43.00823027122898], [-81.27350705457671, 43.00828558712918], [-81.27346791833139, 43.008280522794806], [-81.27348120851241, 43.0082252068991], [-81.2735203447237, 43.00823027122898]]], "type": "Polygon"}, "id": "5", "properties": {"area_m2": 20.22, "category": "Room", "code": "7.6", "is_corridor": false, "name": "Film Viewing", "zone": "Tech Services"}, "type": "Feature"}, {"bbox": [-81.27348120851241, 43.008221455535015, -81.27343892852419, 43.008280522794806], "geometry": {"coordinates": [[[-81.27348120851241, 43.0082252068991], [-81.27346791833139, 43.008280522794806], [-81.27343892852419, 43.00827677142739], [-81.27345221873041, 43.008221455535015], [-81.27348120851241, 43.0082252068991]]], "type": "Polygon"}, "id": "6", "properties": {"area_m2": 14.98, "category": "Room", "code": "7.7", "is_corridor": false, "name": "Comp Lab and Copier", "zone": "Tech Services"}, "type": "Feature"}, {"bbox": [-81.27345221873041, 43.00821864200711, -81.27341718617109, 43.00827677142739], "geometry": {"coordinates": [[[-81.27345221873041, 43.008221455535015], [-81.27343892852419, 43.00827677142739], [-81.27341718617109, 43.00827395789699], [-81.27343047639623, 43.00821864200711], [-81.27345221873041, 43.008221455535015]]], "type": "Polygon"}, "id": "7", "properties": {"area_m2": 11.23, "category": "Service", "code": "2.1", "is_corridor": false, "name": "Storage 2.1", "zone": "General Use Classrooms"}, "type": "Feature"}, {"bbox": [-81.27344316425437, 43.008124414030505, -81.2733498966385, 43.0081911099854], "geometry": {"coordinates": [[[-81.27344316425437, 43.008134730326084], [-81.27342961847779, 43.0081911099854], [-81.2733498966385, 43.00818079368047], [-81.27336344248573, 43.008124414030505], [-81.27344316425437, 43.008134730326084]]], "type": "Polygon"}, "id": "8", "properties": {"area_m2": 41.98, "category": "Room", "code": "6.4", "is_corridor": false, "name": "Masters North", "zone": "French"}, "type": "Feature"}, {"bbox": [-81.27333547864782, 43.00812605094142, -81.27325567995376, 43.00817760499316], "geometry": {"coordinates": [[[-81.27333547864782, 43.00813505431632], [-81.27332525534814, 43.00817760499316], [-81.27325567995376, 43.00816860161213], [-81.27326590329999, 43.00812605094142], [-81.27333547864782, 43.00813505431632]]], "type": "Polygon"}, "id": "9", "properties": {"area_m2": 27.65, "category": "Room", "code": "6.4", "is_corridor": false, "name": "Masters South", "zone": "French"}, "type": "Feature"}, {"bbox": [-81.27326155484141, 43.00812136166691, -81.27321944277725, 43.008168038899406], "geometry": {"coordinates": [[[-81.27326155484141, 43.00812548822908], [-81.27325133149229, 43.008168038899406], [-81.27321944277725, 43.0081639123344], [-81.2732296661477, 43.00812136166691], [-81.27326155484141, 43.00812548822908]]], "type": "Polygon"}, "id": "10", "properties": {"area_m2": 12.67, "category": "Service", "code": "1.16", "is_corridor": false, "name": "Sprinkler Room", "zone": "Building Services"}, "type": "Feature"}, {"bbox": [-81.27322676717576, 43.008111045222584, -81.27313972100832, 43.00816353719169], "geometry": {"coordinates": [[[-81.27322676717576, 43.00812098652445], [-81.27321654380337, 43.00816353719169], [-81.27313972100832, 43.00815359588304], [-81.27314994443208, 43.008111045222584], [-81.27322676717576, 43.00812098652445]]], "type": "Polygon"}, "id": "11", "properties": {"area_m2": 30.53, "category": "Room", "code": "6.3", "is_corridor": false, "name": "PhD Office 6.3", "zone": "French"}, "type": "Feature"}, {"bbox": [-81.27337974786475, 43.00822734758941, -81.27334854541455, 43.008251999180075], "geometry": {"coordinates": [[[-81.27337974786475, 43.00823072383988], [-81.27337463622402, 43.008251999180075], [-81.27334854541455, 43.00824862292844], [-81.273353657064, 43.00822734758941], [-81.27337974786475, 43.00823072383988]]], "type": "Polygon"}, "id": "12", "properties": {"area_m2": 5.18, "category": "Stair", "code": "ELEV-A", "is_corridor": false, "name": "Elevator A", "zone": "Circulation"}, "type": "Feature"}, {"bbox": [-81.27338726162024, 43.00828053593644, -81.27333321044499, 43.0083184511709], "geometry": {"coordinates": [[[-81.27338726162024, 43.00828653816051], [-81.27337959415476, 43.0083184511709], [-81.27333321044499, 43.00831244894374], [-81.27334087793375, 43.00828053593644], [-81.27338726162024, 43.00828653816051]]], "type": "Polygon"}, "id": "13", "properties": {"area_m2": 13.82, "category": "Room", "code": "7.1", "is_corridor": false, "name": "RF Staff B", "zone": "Tech Services"}, "type": "Feature"}, {"bbox": [-81.27330164704337, 43.00822178735347, -81.27325731869342, 43.00827184344869], "geometry": {"coordinates": [[[-81.27330164704337, 43.0082261014751], [-81.2732906569543, 43.00827184344869], [-81.27325731869342, 43.00826752932388], [-81.27326830880645, 43.00822178735347], [-81.27330164704337, 43.0082261014751]]], "type": "Polygon"}, "id": "14", "properties": {"area_m2": 14.24, "category": "Room", "code": "7.8", "is_corridor": false, "name": "Equipment Lending", "zone": "Tech Services"}, "type": "Feature"}, {"bbox": [-81.2732738440929, 43.0081684886139, -81.27310547243582, 43.00831395991756], "geometry": {"coordinates": [[[-81.2732738440929, 43.008186307908375], [-81.27324317399834, 43.00831395991756], [-81.27310547243582, 43.00829614058659], [-81.27313614280665, 43.0081684886139], [-81.2732738440929, 43.008186307908375]]], "type": "Polygon"}, "id": "15", "properties": {"area_m2": 164.16, "category": "Room", "code": "2.18", "is_corridor": false, "name": "Active Learning Space", "zone": "General Use Classrooms"}, "type": "Feature"}, {"bbox": [-81.27324317399834, 43.00829614058659, -81.27308681456476, 43.008391614884395], "geometry": {"coordinates": [[[-81.27324317399834, 43.00831395991756], [-81.27322451629537, 43.008391614884395], [-81.27308681456476, 43.00837379553122], [-81.27310547243582, 43.00829614058659], [-81.27324317399834, 43.00831395991756]]], "type": "Polygon"}, "id": "16", "properties": {"area_m2": 99.86, "category": "Room", "code": "2.3", "is_corridor": false, "name": "Classroom 2.3", "zone": "General Use Classrooms"}, "type": "Feature"}, {"bbox": [-81.27328257291946, 43.00834906421815, -81.27322196044197, 43.008408442393616], "geometry": {"coordinates": [[[-81.27328257291946, 43.008355254055715], [-81.27326979370133, 43.008408442393616], [-81.27322196044197, 43.00840225255076], [-81.27323473970009, 43.00834906421815], [-81.27328257291946, 43.008355254055715]]], "type": "Polygon"}, "id": "17", "properties": {"area_m2": 23.76, "category": "Service", "code": "1.3", "is_corridor": false, "name": "Caretaker Storage", "zone": "Building Services"}, "type": "Feature"}, {"bbox": [-81.2732569198348, 43.008389189306925, -81.2730645749319, 43.008470767828896], "geometry": {"coordinates": [[[-81.2732569198348, 43.008412260661046], [-81.2732428626563, 43.008470767828896], [-81.2730645749319, 43.008447696453125], [-81.27307863227432, 43.008389189306925], [-81.2732569198348, 43.008412260661046]]], "type": "Polygon"}, "id": "18", "properties": {"area_m2": 97.42, "category": "Service", "code": "1.6", "is_corridor": false, "name": "ITS Block 1.6/1.8", "zone": "Building Services"}, "type": "Feature"}, {"bbox": [-81.27340406392257, 43.00830750524895, -81.27331310691709, 43.008417191309], "geometry": {"coordinates": [[[-81.27340406392257, 43.00831613344216], [-81.27337978360387, 43.008417191309], [-81.27331310691709, 43.0084085631018], [-81.27333738734168, 43.00830750524895], [-81.27340406392257, 43.00831613344216]]], "type": "Polygon"}, "id": "19", "properties": {"area_m2": 62.93, "category": "Service", "code": "1.11", "is_corridor": false, "name": "ITS 1.11", "zone": "Building Services"}, "type": "Feature"}, {"bbox": [-81.27339300062573, 43.00841444464636, -81.27330339827576, 43.00847757418573], "geometry": {"coordinates": [[[-81.27339300062573, 43.00842438583615], [-81.27338022148857, 43.00847757418573], [-81.27330339827576, 43.008467632987475], [-81.27331617747716, 43.00841444464636], [-81.27339300062573, 43.00842438583615]]], "type": "Polygon"}, "id": "20", "properties": {"area_m2": 38.16, "category": "Stair", "code": "STAIR-C", "is_corridor": false, "name": "Central Stair", "zone": "Circulation"}, "type": "Feature"}, {"bbox": [-81.27336572654086, 43.008467070276595, -81.27328627056569, 43.00852888683797], "geometry": {"coordinates": [[[-81.27336572654086, 43.0084756984919], [-81.27335294736953, 43.00852888683797], [-81.27328627056569, 43.008520258615306], [-81.27329904979277, 43.008467070276595], [-81.27336572654086, 43.0084756984919]]], "type": "Polygon"}, "id": "21", "properties": {"area_m2": 33.12, "category": "Facility", "code": "1.12", "is_corridor": false, "name": "BF Female WR", "zone": "Building Services"}, "type": "Feature"}, {"bbox": [-81.27335294736953, 43.008520258615306, -81.27327349131656, 43.0085820751821], "geometry": {"coordinates": [[[-81.27335294736953, 43.00852888683797], [-81.27334016817612, 43.0085820751821], [-81.27327349131656, 43.008573446952084], [-81.27328627056569, 43.008520258615306], [-81.27335294736953, 43.00852888683797]]], "type": "Polygon"}, "id": "22", "properties": {"area_m2": 33.12, "category": "Facility", "code": "1.13", "is_corridor": false, "name": "BF Male WR", "zone": "Building Services"}, "type": "Feature"}, {"bbox": [-81.27334016817612, 43.008573446952084, -81.27326377907247, 43.00862249832237], "geometry": {"coordinates": [[[-81.27334016817612, 43.0085820751821], [-81.2733304559744, 43.00862249832237], [-81.27326377907247, 43.00861387008675], [-81.27327349131656, 43.008573446952084], [-81.27334016817612, 43.0085820751821]]], "type": "Polygon"}, "id": "23", "properties": {"area_m2": 25.17, "category": "Facility", "code": "1.14", "is_corridor": false, "name": "Vending", "zone": "Building Services"}, "type": "Feature"}, {"bbox": [-81.27325607967369, 43.00846577022685, -81.27314857203386, 43.00853327823889], "geometry": {"coordinates": [[[-81.27325607967369, 43.00847796237179], [-81.27324278923616, 43.00853327823889], [-81.27314857203386, 43.008521086083135], [-81.27316186255331, 43.00846577022685], [-81.27325607967369, 43.00847796237179]]], "type": "Polygon"}, "id": "24", "properties": {"area_m2": 48.67, "category": "Hall", "code": "8.4", "is_corridor": false, "name": "Student Commons 8.4", "zone": "General Use Common Space"}, "type": "Feature"}, {"bbox": [-81.27324278923616, 43.008520148221784, -81.27311627696419, 43.008637527367426], "geometry": {"coordinates": [[[-81.27324278923616, 43.00853327823889], [-81.2732177418083, 43.008637527367426], [-81.27311627696419, 43.008624397328354], [-81.27314132455831, 43.008520148221784], [-81.27324278923616, 43.00853327823889]]], "type": "Polygon"}, "id": "25", "properties": {"area_m2": 98.78, "category": "Room", "code": "2.8", "is_corridor": false, "name": "Classroom 2.8", "zone": "General Use Classrooms"}, "type": "Feature"}, {"bbox": [-81.27321288214107, 43.00861527046985, -81.27300630403417, 43.00873270364153], "geometry": {"coordinates": [[[-81.27321288214107, 43.00863909218645], [-81.27319039049303, 43.00873270364153], [-81.27300630403417, 43.00870888188914], [-81.27302879595304, 43.00861527046985], [-81.27321288214107, 43.00863909218645]]], "type": "Polygon"}, "id": "26", "properties": {"area_m2": 160.93, "category": "Room", "code": "4.7", "is_corridor": false, "name": "Writing Lab", "zone": "English + Writing"}, "type": "Feature"}, {"bbox": [-81.27319183999329, 43.008723887751934, -81.27310743984752, 43.00879458966916], "geometry": {"coordinates": [[[-81.27319183999329, 43.00873289121321], [-81.27317701591659, 43.00879458966916], [-81.27310743984752, 43.008785586198975], [-81.27312226399168, 43.008723887751934], [-81.27319183999329, 43.00873289121321]]], "type": "Polygon"}, "id": "27", "properties": {"area_m2": 40.09, "category": "Hall", "code": "8.10", "is_corridor": false, "name": "Student Commons 8.10", "zone": "General Use Common Space"}, "type": "Feature"}, {"bbox": [-81.27316098386444, 43.00877707350283, -81.27313029224969, 43.008799597598404], "geometry": {"coordinates": [[[-81.27316098386444, 43.00878044980285], [-81.27315638327897, 43.008799597598404], [-81.27313029224969, 43.00879622129734], [-81.27313489284303, 43.00877707350283], [-81.27316098386444, 43.00878044980285]]], "type": "Polygon"}, "id": "28", "properties": {"area_m2": 4.67, "category": "Stair", "code": "ELEV-B", "is_corridor": false, "name": "Elevator B", "zone": "Circulation"}, "type": "Feature"}, {"bbox": [-81.27328862756985, 43.00880190495752, -81.273227412401, 43.008834563048254], "geometry": {"coordinates": [[[-81.27328862756985, 43.00880903264753], [-81.27328249350526, 43.008834563048254], [-81.273227412401, 43.008827435355336], [-81.27323354648769, 43.00880190495752], [-81.27328862756985, 43.00880903264753]]], "type": "Polygon"}, "id": "29", "properties": {"area_m2": 13.13, "category": "Stair", "code": "STAIR-E", "is_corridor": false, "name": "East Stair", "zone": "Circulation"}, "type": "Feature"}, {"bbox": [-81.27329057760308, 43.008743649616854, -81.27322620790302, 43.00877774661607], "geometry": {"coordinates": [[[-81.27329057760308, 43.00875115244827], [-81.27328418795919, 43.00877774661607], [-81.27322620790302, 43.00877024378145], [-81.27323259757114, 43.008743649616854], [-81.27329057760308, 43.00875115244827]]], "type": "Polygon"}, "id": "30", "properties": {"area_m2": 14.4, "category": "Facility", "code": "1.12", "is_corridor": false, "name": "Female WR East", "zone": "Building Services"}, "type": "Feature"}, {"bbox": [-81.27328418795919, 43.00877024378145, -81.27321905146819, 43.00880753208342], "geometry": {"coordinates": [[[-81.27328418795919, 43.00877774661607], [-81.2732770315515, 43.00880753208342], [-81.27321905146819, 43.008800029245236], [-81.27322620790302, 43.00877024378145], [-81.27328418795919, 43.00877774661607]]], "type": "Polygon"}, "id": "31", "properties": {"area_m2": 16.13, "category": "Facility", "code": "1.13", "is_corridor": false, "name": "Male WR East", "zone": "Building Services"}, "type": "Feature"}, {"bbox": [-81.27328223791913, 43.008819683254345, -81.27313423810462, 43.008938812179984], "geometry": {"coordinates": [[[-81.27328223791913, 43.00883562681495], [-81.27325744602211, 43.008938812179984], [-81.27313423810462, 43.00892286859297], [-81.27315903020144, 43.008819683254345], [-81.27328223791913, 43.00883562681495]]], "type": "Polygon"}, "id": "32", "properties": {"area_m2": 118.73, "category": "Hall", "code": "3.15", "is_corridor": false, "name": "Film Screening Room 1", "zone": "Arts + Humanities"}, "type": "Feature"}, {"bbox": [-81.27325744602211, 43.00892286859297, -81.2731099571046, 43.009039870004685], "geometry": {"coordinates": [[[-81.27325744602211, 43.008938812179984], [-81.27323316521782, 43.009039870004685], [-81.2731099571046, 43.009023926391826], [-81.27313423810462, 43.00892286859297], [-81.27325744602211, 43.008938812179984]]], "type": "Polygon"}, "id": "33", "properties": {"area_m2": 116.28, "category": "Hall", "code": "3.15", "is_corridor": false, "name": "Film Screening Room 2", "zone": "Arts + Humanities"}, "type": "Feature"}, {"bbox": [-81.27313293916353, 43.00880880404272, -81.27304761095127, 43.00893012994972], "geometry": {"coordinates": [[[-81.27313293916353, 43.008816306953904], [-81.27310559112904, 43.00893012994972], [-81.27304761095127, 43.00892262702484], [-81.27307495908948, 43.00880880404272], [-81.27313293916353, 43.008816306953904]]], "type": "Polygon"}, "id": "34", "properties": {"area_m2": 61.63, "category": "Room", "code": "4.4", "is_corridor": false, "name": "Masters 4.4 West", "zone": "English + Writing"}, "type": "Feature"}, {"bbox": [-81.27310482436025, 43.00892581832328, -81.2730348314128, 43.0089833182625], "geometry": {"coordinates": [[[-81.27310482436025, 43.008933321248534], [-81.27309281163903, 43.0089833182625], [-81.2730348314128, 43.00897581533121], [-81.27304684417959, 43.00892581832328], [-81.27310482436025, 43.008933321248534]]], "type": "Polygon"}, "id": "35", "properties": {"area_m2": 27.07, "category": "Room", "code": "4.4", "is_corridor": false, "name": "Masters 4.4 East", "zone": "English + Writing"}, "type": "Feature"}, {"bbox": [-81.27305529604274, 43.0089783205547, -81.27300158721175, 43.00902649841016], "geometry": {"coordinates": [[[-81.27305529604274, 43.00898394776467], [-81.27304507240886, 43.00902649841016], [-81.27300158721175, 43.00902087119635], [-81.27301181087472, 43.0089783205547], [-81.27305529604274, 43.00898394776467]]], "type": "Polygon"}, "id": "36", "properties": {"area_m2": 17.28, "category": "Room", "code": "4.4", "is_corridor": false, "name": "Masters 4.4 SE", "zone": "English + Writing"}, "type": "Feature"}, {"bbox": [-81.2730089118638, 43.00896669093507, -81.27291171782959, 43.009020496048166], "geometry": {"coordinates": [[[-81.2730089118638, 43.00897794540679], [-81.27299868819891, 43.009020496048166], [-81.27291171782959, 43.009009241568776], [-81.27292194155264, 43.00896669093507], [-81.2730089118638, 43.00897794540679]]], "type": "Polygon"}, "id": "37", "properties": {"area_m2": 34.56, "category": "Room", "code": "4.2", "is_corridor": false, "name": "Faculty Offices SW", "zone": "English + Writing"}, "type": "Feature"}, {"bbox": [-81.27305957095342, 43.009027325587724, -81.2728989381559, 43.00908212517154], "geometry": {"coordinates": [[[-81.27305957095342, 43.00904702088901], [-81.27305113645029, 43.00908212517154], [-81.2728989381559, 43.00906242985918], [-81.27290737274299, 43.009027325587724], [-81.27305957095342, 43.00904702088901]]], "type": "Polygon"}, "id": "38", "properties": {"area_m2": 49.9, "category": "Room", "code": "4.2", "is_corridor": false, "name": "Faculty Offices SE", "zone": "English + Writing"}, "type": "Feature"}, {"bbox": [-81.27328910083324, 43.00904744228093, -81.27321058238684, 43.00911119883407], "geometry": {"coordinates": [[[-81.27328910083324, 43.00905588296873], [-81.27327581030073, 43.00911119883407], [-81.27321058238684, 43.00910275813877], [-81.27322387297606, 43.00904744228093], [-81.27328910083324, 43.00905588296873]]], "type": "Polygon"}, "id": "39", "properties": {"area_m2": 33.7, "category": "Service", "code": "1.15", "is_corridor": false, "name": "Receiving", "zone": "Building Services"}, "type": "Feature"}, {"bbox": [-81.27322097396059, 43.00904181513508, -81.27316709712085, 43.00910238299591], "geometry": {"coordinates": [[[-81.27322097396059, 43.00904706713838], [-81.27320768336887, 43.00910238299591], [-81.27316709712085, 43.00909713098793], [-81.27318038774786, 43.00904181513508], [-81.27322097396059, 43.00904706713838]]], "type": "Polygon"}, "id": "40", "properties": {"area_m2": 20.97, "category": "Room", "code": "1.4", "is_corridor": false, "name": "Office 1.4", "zone": "Building Services"}, "type": "Feature"}, {"bbox": [-81.27317748873293, 43.00903112351243, -81.2730844751373, 43.00909675584396], "geometry": {"coordinates": [[[-81.27317748873293, 43.00904143999143], [-81.27316419810339, 43.00909675584396], [-81.2730844751373, 43.00908643935579], [-81.27309776583614, 43.00903112351243], [-81.27317748873293, 43.00904143999143]]], "type": "Polygon"}, "id": "41", "properties": {"area_m2": 41.18, "category": "Service", "code": "1.7", "is_corridor": false, "name": "High Voltage", "zone": "Building Services"}, "type": "Feature"}, {"bbox": [-81.2730877172649, 43.00909426341993, -81.27305250886954, 43.009129740295556], "geometry": {"coordinates": [[[-81.2730877172649, 43.00909782730979], [-81.27308004954345, 43.009129740295556], [-81.27305250886954, 43.009126176403875], [-81.27306017660483, 43.00909426341993], [-81.2730877172649, 43.00909782730979]]], "type": "Polygon"}, "id": "42", "properties": {"area_m2": 8.21, "category": "Stair", "code": "STAIR-X", "is_corridor": false, "name": "East Entry Stair", "zone": "Circulation"}, "type": "Feature"}, {"bbox": [-81.27363178016104, 43.00864662773637, -81.27354218126499, 43.00872727848516], "geometry": {"coordinates": [[[-81.27363178016104, 43.00865600606433], [-81.27361465632394, 43.00872727848516], [-81.27354218126499, 43.00871790014648], [-81.27355930518328, 43.00864662773637], [-81.27363178016104, 43.00865600606433]]], "type": "Polygon"}, "id": "43", "properties": {"area_m2": 48.24, "category": "Room", "code": "5.4", "is_corridor": false, "name": "Masters 5.4 NW", "zone": "Modern Language + Literature"}, "type": "Feature"}, {"bbox": [-81.27361414516402, 43.008720590382694, -81.27354014023783, 43.00875387267116], "geometry": {"coordinates": [[[-81.27361414516402, 43.008729406020045], [-81.27360826682234, 43.00875387267116], [-81.27354014023783, 43.00874505703034], [-81.2735460186057, 43.008720590382694], [-81.27361414516402, 43.008729406020045]]], "type": "Polygon"}, "id": "44", "properties": {"area_m2": 15.57, "category": "Room", "code": "5.2", "is_corridor": false, "name": "Faculty Office 5.2 A", "zone": "Modern Language + Literature"}, "type": "Feature"}, {"bbox": [-81.27360826682234, 43.00874505703034, -81.27353375070223, 43.00878046685667], "geometry": {"coordinates": [[[-81.27360826682234, 43.00875387267116], [-81.27360187731523, 43.00878046685667], [-81.27353375070223, 43.00877165121208], [-81.27354014023783, 43.00874505703034], [-81.27360826682234, 43.00875387267116]]], "type": "Polygon"}, "id": "45", "properties": {"area_m2": 16.92, "category": "Room", "code": "5.2", "is_corridor": false, "name": "Faculty Office 5.2 B", "zone": "Modern Language + Literature"}, "type": "Feature"}, {"bbox": [-81.27360187731523, 43.00877165121208, -81.27352684999761, 43.00880918857648], "geometry": {"coordinates": [[[-81.27360187731523, 43.00878046685667], [-81.27359497664136, 43.00880918857648], [-81.27352684999761, 43.00880037292783], [-81.27353375070223, 43.00877165121208], [-81.27360187731523, 43.00878046685667]]], "type": "Polygon"}, "id": "46", "properties": {"area_m2": 18.27, "category": "Room", "code": "5.2", "is_corridor": false, "name": "Faculty Office 5.2 C", "zone": "Modern Language + Literature"}, "type": "Feature"}, {"bbox": [-81.27358782038019, 43.008834660025286, -81.27354630318128, 43.008873014618516], "geometry": {"coordinates": [[[-81.27358782038019, 43.00883897406311], [-81.27357964178752, 43.008873014618516], [-81.27354630318128, 43.00886870057833], [-81.27355448179179, 43.008834660025286], [-81.27358782038019, 43.00883897406311]]], "type": "Polygon"}, "id": "47", "properties": {"area_m2": 10.6, "category": "Stair", "code": "STAIR-N", "is_corridor": false, "name": "North Stair", "zone": "Circulation"}, "type": "Feature"}, {"bbox": [-81.27355448179179, 43.00882903300483, -81.27350281804975, 43.00886870057833], "geometry": {"coordinates": [[[-81.27355448179179, 43.008834660025286], [-81.27354630318128, 43.00886870057833], [-81.27350281804975, 43.008863073554814], [-81.27351099668351, 43.00882903300483], [-81.27355448179179, 43.008834660025286]]], "type": "Polygon"}, "id": "48", "properties": {"area_m2": 13.82, "category": "Room", "code": "5.1", "is_corridor": false, "name": "Office 5.1", "zone": "Modern Language + Literature"}, "type": "Feature"}, {"bbox": [-81.27351848893534, 43.00876733980528, -81.27345353491025, 43.00886232328374], "geometry": {"coordinates": [[[-81.27351848893534, 43.00877296683946], [-81.2734970200328, 43.00886232328374], [-81.27345353491025, 43.008856696241494], [-81.27347500387387, 43.00876733980528], [-81.27351848893534, 43.00877296683946]]], "type": "Polygon"}, "id": "49", "properties": {"area_m2": 36.29, "category": "Room", "code": "5.4", "is_corridor": false, "name": "Masters 5.4 NE", "zone": "Modern Language + Literature"}, "type": "Feature"}, {"bbox": [-81.27352913575672, 43.008712273121226, -81.27349179552589, 43.0087449337564], "geometry": {"coordinates": [[[-81.27352913575672, 43.008716212040646], [-81.27352223505613, 43.0087449337564], [-81.27349179552589, 43.008740994835165], [-81.2734986962402, 43.008712273121226], [-81.27352913575672, 43.008716212040646]]], "type": "Polygon"}, "id": "50", "properties": {"area_m2": 8.16, "category": "Facility", "code": "1.12", "is_corridor": false, "name": "Female WR North", "zone": "Building Services"}, "type": "Feature"}, {"bbox": [-81.27352223505613, 43.008740994835165, -81.2734851503875, 43.008772591704364], "geometry": {"coordinates": [[[-81.27352223505613, 43.0087449337564], [-81.273515589931, 43.008772591704364], [-81.2734851503875, 43.0087686527814], [-81.27349179552589, 43.008740994835165], [-81.27352223505613, 43.0087449337564]]], "type": "Polygon"}, "id": "51", "properties": {"area_m2": 7.86, "category": "Facility", "code": "1.13", "is_corridor": false, "name": "Male WR North", "zone": "Building Services"}, "type": "Feature"}, {"bbox": [-81.27353943936903, 43.008644693083696, -81.27350329310153, 43.008678229916754], "geometry": {"coordinates": [[[-81.27353943936903, 43.00864844443276], [-81.27353228309968, 43.008678229916754], [-81.27350329310153, 43.00867447856589], [-81.27351044938446, 43.008644693083696], [-81.27353943936903, 43.00864844443276]]], "type": "Polygon"}, "id": "52", "properties": {"area_m2": 8.06, "category": "Stair", "code": "ELEV-C", "is_corridor": false, "name": "Elevator C", "zone": "Circulation"}, "type": "Feature"}, {"bbox": [-81.27350857271196, 43.00863162231615, -81.27342749913194, 43.008706016446176], "geometry": {"coordinates": [[[-81.27350857271196, 43.008640062879486], [-81.2734927266468, 43.008706016446176], [-81.27342749913194, 43.00869757587391], [-81.27344334526471, 43.00863162231615], [-81.27350857271196, 43.008640062879486]]], "type": "Polygon"}, "id": "53", "properties": {"area_m2": 40.18, "category": "Room", "code": "5.2", "is_corridor": false, "name": "Faculty Office 5.2 West", "zone": "Modern Language + Literature"}, "type": "Feature"}, {"bbox": [-81.27344334526471, 43.00862693309822, -81.27339126163139, 43.00869757587391], "geometry": {"coordinates": [[[-81.27344334526471, 43.00863162231615], [-81.27342749913194, 43.00869757587391], [-81.27339126163139, 43.00869288665103], [-81.27340710780175, 43.00862693309822], [-81.27344334526471, 43.00863162231615]]], "type": "Polygon"}, "id": "54", "properties": {"area_m2": 22.32, "category": "Room", "code": "5.3", "is_corridor": false, "name": "PhD 5.3 W1", "zone": "Modern Language + Literature"}, "type": "Feature"}, {"bbox": [-81.27340420880493, 43.0086085512533, -81.27324921068244, 43.00869251151271], "geometry": {"coordinates": [[[-81.27340420880493, 43.0086265579603], [-81.2733883626316, 43.00869251151271], [-81.27324921068244, 43.008674504786676], [-81.27326505700005, 43.0086085512533], [-81.27340420880493, 43.0086265579603]]], "type": "Polygon"}, "id": "55", "properties": {"area_m2": 85.71, "category": "Room", "code": "5.3", "is_corridor": false, "name": "PhD 5.3 W2", "zone": "Modern Language + Literature"}, "type": "Feature"}, {"bbox": [-81.27348343448726, 43.008705148166406, -81.27340440545719, 43.00877103216942], "geometry": {"coordinates": [[[-81.27348343448726, 43.008713588743966], [-81.27346963303768, 43.00877103216942], [-81.27340440545719, 43.008762591584095], [-81.27341820696566, 43.008705148166406], [-81.27348343448726, 43.008713588743966]]], "type": "Polygon"}, "id": "56", "properties": {"area_m2": 34.99, "category": "Room", "code": "5.3", "is_corridor": false, "name": "PhD 5.3 E1", "zone": "Modern Language + Literature"}, "type": "Feature"}, {"bbox": [-81.27341530796511, 43.00869633241237, -81.27333627889219, 43.0087622164461], "geometry": {"coordinates": [[[-81.27341530796511, 43.00870477302877], [-81.27340150645402, 43.0087622164461], [-81.27333627889219, 43.00875377582194], [-81.27335008046215, 43.00869633241237], [-81.27341530796511, 43.00870477302877]]], "type": "Polygon"}, "id": "57", "properties": {"area_m2": 34.99, "category": "Room", "code": "5.3", "is_corridor": false, "name": "PhD 5.3 E2", "zone": "Modern Language + Literature"}, "type": "Feature"}, {"bbox": [-81.27334573196259, 43.00868732904725, -81.27326670284592, 43.00875321311233], "geometry": {"coordinates": [[[-81.27334573196259, 43.0086957697033], [-81.2733319303887, 43.00875321311233], [-81.27326670284592, 43.00874477244851], [-81.2732805044787, 43.00868732904725], [-81.27334573196259, 43.0086957697033]]], "type": "Polygon"}, "id": "58", "properties": {"area_m2": 34.99, "category": "Room", "code": "5.3", "is_corridor": false, "name": "PhD 5.3 E3", "zone": "Modern Language + Literature"}, "type": "Feature"}, {"bbox": [-81.27327615598041, 43.00868301491979, -81.27323336433093, 43.00874420973626], "geometry": {"coordinates": [[[-81.27327615598041, 43.008686766335515], [-81.2732623543437, 43.00874420973626], [-81.27323336433093, 43.00874045831708], [-81.27324716599384, 43.00868301491979], [-81.27327615598041, 43.008686766335515]]], "type": "Polygon"}, "id": "59", "properties": {"area_m2": 15.55, "category": "Room", "code": "5.3", "is_corridor": false, "name": "PhD 5.3 E4", "zone": "Modern Language + Literature"}, "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+    geo_json_d1bb3fca33b8171125d7566559803297.bindTooltip(
+    function(layer){
+    let div = L.DomUtil.create('div');
+    
+    let handleObject = feature => {
+        if (feature === null) {
+            return '';
+        } else if (typeof(feature)=='object') {
+            return JSON.stringify(feature);
+        } else {
+            return feature;
+        }
+    }
+    let fields = ["name", "zone", "area_m2"];
+    let aliases = ["room", "department", "area m2"];
+    let table = '<table>' +
+        String(
+        fields.map(
+        (v,i)=>
+        `<tr>
+            <th>${aliases[i]}</th>
+            
+            <td>${handleObject(layer.feature.properties[v])}</td>
+        </tr>`).join(''))
+    +'</table>';
+    div.innerHTML=table;
+    
+    return div
+    }
+    ,{
+  "sticky": true,
+  "className": "foliumtooltip",
+});
+                     
+    
+    geo_json_d1bb3fca33b8171125d7566559803297.bindPopup(
+    function(layer){
+    let div = L.DomUtil.create('div');
+    
+    let handleObject = feature => {
+        if (feature === null) {
+            return '';
+        } else if (typeof(feature)=='object') {
+            return JSON.stringify(feature);
+        } else {
+            return feature;
+        }
+    }
+    let fields = ["name", "code", "category", "zone", "area_m2"];
+    let aliases = ["name", "code", "category", "zone", "area_m2"];
+    let table = '<table>' +
+        String(
+        fields.map(
+        (v,i)=>
+        `<tr>
+            <th>${aliases[i].toLocaleString()}</th>
+            
+            <td>${handleObject(layer.feature.properties[v]).toLocaleString()}</td>
+        </tr>`).join(''))
+    +'</table>';
+    div.innerHTML=table;
+    
+    return div
+    }
+    ,{
+  "className": "foliumpopup",
+});
+                     
+    
+            geo_json_d1bb3fca33b8171125d7566559803297.addTo(map_62e4f79298861ebaa5e2fd95dada2e6a);
+        
+    
+        function geo_json_994ac116f11bc50c37298235e9329b14_styler(feature) {
+            switch(feature.id) {
+                default:
+                    return {"color": "#a89a63", "fillColor": "#f4ecd0", "fillOpacity": 0.7, "weight": 0.6};
+            }
+        }
+
+        function geo_json_994ac116f11bc50c37298235e9329b14_onEachFeature(feature, layer) {
+
+            layer.on({
+            });
+        };
+        var geo_json_994ac116f11bc50c37298235e9329b14 = L.geoJson(null, {
+                onEachFeature: geo_json_994ac116f11bc50c37298235e9329b14_onEachFeature,
+            
+                style: geo_json_994ac116f11bc50c37298235e9329b14_styler,
+            ...{
+}
+        });
+
+        function geo_json_994ac116f11bc50c37298235e9329b14_add (data) {
+            geo_json_994ac116f11bc50c37298235e9329b14
+                .addData(data);
+        }
+            geo_json_994ac116f11bc50c37298235e9329b14_add({"bbox": [-81.2736123380426, 43.00815359588304, -81.27290737274299, 43.00910370885969], "features": [{"bbox": [-81.2733651582624, 43.00816822387284, -81.27324317399834, 43.00832521414647], "geometry": {"coordinates": [[[-81.2733651582624, 43.008179478075434], [-81.27333014344727, 43.00832521414647], [-81.27324317399834, 43.00831395991756], [-81.27327818901269, 43.00816822387284], [-81.2733651582624, 43.008179478075434]]], "type": "Polygon"}, "id": "0", "properties": {"area_m2": 118.37, "category": "Circulation", "code": null, "is_corridor": true, "name": "West Hall", "zone": "Circulation"}, "type": "Feature"}, {"bbox": [-81.27333304242944, 43.00832014975164, -81.27317011504319, 43.008828750941866], "geometry": {"coordinates": [[[-81.27333304242944, 43.008325589286294], [-81.27321215061376, 43.008828750941866], [-81.27317011504319, 43.008823311363294], [-81.27329100719133, 43.00832014975164], [-81.27333304242944, 43.008325589286294]]], "type": "Polygon"}, "id": "1", "properties": {"area_m2": 197.52, "category": "Circulation", "code": null, "is_corridor": true, "name": "Main Corridor", "zone": "Circulation"}, "type": "Feature"}, {"bbox": [-81.27317701591659, 43.00878839978796, -81.27306469668342, 43.00910370885969], "geometry": {"coordinates": [[[-81.27317701591659, 43.00879458966916], [-81.27317011504319, 43.008823311363294], [-81.27315851902503, 43.00882181078717], [-81.2730907878378, 43.00910370885969], [-81.27306469668342, 43.00910033254385], [-81.27313242798624, 43.008818434486614], [-81.27312228147193, 43.00881712147923], [-81.27312918236693, 43.00878839978796], [-81.27317701591659, 43.00879458966916]]], "type": "Polygon"}, "id": "2", "properties": {"area_m2": 81.52, "category": "Circulation", "code": null, "is_corridor": true, "name": "East Corridor", "zone": "Circulation"}, "type": "Feature"}, {"bbox": [-81.2736123380426, 43.00817628677444, -81.27335800196329, 43.00824115011456], "geometry": {"coordinates": [[[-81.2736123380426, 43.00820817332116], [-81.27360441512526, 43.00824115011456], [-81.27335800196329, 43.00820926355098], [-81.27336592500832, 43.00817628677444], [-81.2736123380426, 43.00820817332116]]], "type": "Polygon"}, "id": "3", "properties": {"area_m2": 75.89, "category": "Circulation", "code": null, "is_corridor": true, "name": "West Wing Corridor", "zone": "Circulation"}, "type": "Feature"}, {"bbox": [-81.27327742226232, 43.00815359588304, -81.27313614280665, 43.008186307908375], "geometry": {"coordinates": [[[-81.27327742226232, 43.008171415173244], [-81.2732738440929, 43.008186307908375], [-81.27313614280665, 43.0081684886139], [-81.27313972100832, 43.00815359588304], [-81.27327742226232, 43.008171415173244]]], "type": "Polygon"}, "id": "4", "properties": {"area_m2": 19.15, "category": "Circulation", "code": null, "is_corridor": true, "name": "West Service Corridor", "zone": "Circulation"}, "type": "Feature"}, {"bbox": [-81.2735396218306, 43.00867200211147, -81.27324426699538, 43.00872052874654], "geometry": {"coordinates": [[[-81.2735396218306, 43.008709891073714], [-81.27353706601839, 43.00872052874654], [-81.27324426699538, 43.00868263977781], [-81.27324682285654, 43.00867200211147], [-81.2735396218306, 43.008709891073714]]], "type": "Polygon"}, "id": "5", "properties": {"area_m2": 29.09, "category": "Circulation", "code": null, "is_corridor": true, "name": "North Wing Corridor", "zone": "Circulation"}, "type": "Feature"}, {"bbox": [-81.27354780767325, 43.008711268339056, -81.27350519866968, 43.00883015841025], "geometry": {"coordinates": [[[-81.27354780767325, 43.00871314401159], [-81.27351969370454, 43.00883015841025], [-81.27350519866968, 43.008828282734186], [-81.27353331266507, 43.008711268339056], [-81.27354780767325, 43.00871314401159]]], "type": "Polygon"}, "id": "6", "properties": {"area_m2": 15.84, "category": "Circulation", "code": null, "is_corridor": true, "name": "North Upper Corridor", "zone": "Circulation"}, "type": "Feature"}, {"bbox": [-81.27308054330788, 43.00901243286625, -81.27290737274299, 43.00904927176769], "geometry": {"coordinates": [[[-81.27308054330788, 43.009034379040955], [-81.2730769650408, 43.00904927176769], [-81.27290737274299, 43.009027325587724], [-81.27291095104978, 43.00901243286625], [-81.27308054330788, 43.009034379040955]]], "type": "Polygon"}, "id": "7", "properties": {"area_m2": 23.59, "category": "Circulation", "code": null, "is_corridor": true, "name": "SE Wing Corridor", "zone": "Circulation"}, "type": "Feature"}, {"bbox": [-81.27328389798883, 43.0090222382368, -81.27309486682223, 43.00905494511636], "geometry": {"coordinates": [[[-81.27328389798883, 43.00904643498318], [-81.27328185329267, 43.00905494511636], [-81.27309486682223, 43.00903074836668], [-81.27309691154339, 43.0090222382368], [-81.27328389798883, 43.00904643498318]]], "type": "Polygon"}, "id": "8", "properties": {"area_m2": 14.86, "category": "Circulation", "code": null, "is_corridor": true, "name": "East Service Corridor", "zone": "Circulation"}, "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+            geo_json_994ac116f11bc50c37298235e9329b14.addTo(map_62e4f79298861ebaa5e2fd95dada2e6a);
+        
+    
+        function geo_json_0f724e931856f33c06f36b899116a074_styler(feature) {
+            switch(feature.id) {
+                default:
+                    return {"color": "#1e8449", "weight": 2};
+            }
+        }
+
+        function geo_json_0f724e931856f33c06f36b899116a074_onEachFeature(feature, layer) {
+
+            layer.on({
+            });
+        };
+        var geo_json_0f724e931856f33c06f36b899116a074 = L.geoJson(null, {
+                onEachFeature: geo_json_0f724e931856f33c06f36b899116a074_onEachFeature,
+            
+                style: geo_json_0f724e931856f33c06f36b899116a074_styler,
+            ...{
+}
+        });
+
+        function geo_json_0f724e931856f33c06f36b899116a074_add (data) {
+            geo_json_0f724e931856f33c06f36b899116a074
+                .addData(data);
+        }
+            geo_json_0f724e931856f33c06f36b899116a074_add({"bbox": [-81.27362359804972, 43.008122538334426, -81.2729091618966, 43.00913105586236], "features": [{"bbox": [-81.27331886222316, 43.008185552418226, -81.27307518635209, 43.00911265836428], "geometry": {"coordinates": [[-81.27331886222316, 43.008185552418226], [-81.27328665871885, 43.00831958704027], [-81.27331419904593, 43.00832315087611], [-81.2731966297197, 43.00881248354757], [-81.27314879615419, 43.008806293674574], [-81.27307518635209, 43.00911265836428]], "type": "LineString"}, "id": "0", "properties": {"length_m": 111.12, "name": "Main Spine", "type": "Corridor Centerline"}, "type": "Feature"}, {"bbox": [-81.27359426505713, 43.008185552418226, -81.27331886222316, 43.00822119040168], "geometry": {"coordinates": [[-81.27331886222316, 43.008185552418226], [-81.27359426505713, 43.00822119040168]], "type": "LineString"}, "id": "1", "properties": {"length_m": 22.8, "name": "West Wing Branch", "type": "Corridor Centerline"}, "type": "Feature"}, {"bbox": [-81.27331886222316, 43.00816398173779, -81.2731521711889, 43.008185552418226], "geometry": {"coordinates": [[-81.27331886222316, 43.008185552418226], [-81.2731521711889, 43.00816398173779]], "type": "LineString"}, "id": "2", "properties": {"length_m": 13.8, "name": "West Service Branch", "type": "Corridor Centerline"}, "type": "Feature"}, {"bbox": [-81.27334894762157, 43.008122538334426, -81.27331886222316, 43.008185552418226], "geometry": {"coordinates": [[-81.27331886222316, 43.008185552418226], [-81.27334894762157, 43.008122538334426]], "type": "LineString"}, "id": "3", "properties": {"length_m": 7.42, "name": "Tunnel Link", "type": "Corridor Centerline"}, "type": "Feature"}, {"bbox": [-81.2735383439246, 43.00867525766264, -81.27322960043648, 43.00882903300483], "geometry": {"coordinates": [[-81.27322960043648, 43.00867525766264], [-81.2735383439246, 43.00871520991013], [-81.27351099668351, 43.00882903300483]], "type": "LineString"}, "id": "4", "properties": {"length_m": 38.4, "name": "North Wing Branch", "type": "Corridor Centerline"}, "type": "Feature"}, {"bbox": [-81.27359335917669, 43.00882214135171, -81.27351099668351, 43.00882903300483], "geometry": {"coordinates": [[-81.27351099668351, 43.00882903300483], [-81.27359335917669, 43.00882214135171]], "type": "LineString"}, "id": "5", "properties": {"length_m": 6.76, "name": "North Exit Link", "type": "Corridor Centerline"}, "type": "Feature"}, {"bbox": [-81.2730917997394, 43.009019879227004, -81.2729091618966, 43.00904351356142], "geometry": {"coordinates": [[-81.2730917997394, 43.00904351356142], [-81.2729091618966, 43.009019879227004]], "type": "LineString"}, "id": "6", "properties": {"length_m": 15.12, "name": "SE Wing Branch", "type": "Corridor Centerline"}, "type": "Feature"}, {"bbox": [-81.27328313122784, 43.00902542953551, -81.27309614477302, 43.00904962628313], "geometry": {"coordinates": [[-81.27309614477302, 43.00902542953551], [-81.27328313122784, 43.00904962628313]], "type": "LineString"}, "id": "7", "properties": {"length_m": 15.48, "name": "East Service Branch", "type": "Corridor Centerline"}, "type": "Feature"}, {"bbox": [-81.27314879615419, 43.008794910852174, -81.27309473744752, 43.008806293674574], "geometry": {"coordinates": [[-81.27314879615419, 43.008806293674574], [-81.27309473744752, 43.008794910852174]], "type": "LineString"}, "id": "8", "properties": {"length_m": 4.59, "name": "BF Entry South Link", "type": "Corridor Centerline"}, "type": "Feature"}, {"bbox": [-81.27362359804972, 43.00822119040168, -81.27359426505713, 43.00823595453785], "geometry": {"coordinates": [[-81.27359426505713, 43.00822119040168], [-81.27362359804972, 43.00823595453785]], "type": "LineString"}, "id": "9", "properties": {"length_m": 2.9, "name": "BF Entry NW Link", "type": "Corridor Centerline"}, "type": "Feature"}, {"bbox": [-81.27307518635209, 43.00911265836428, -81.27306478767821, 43.00913105586236], "geometry": {"coordinates": [[-81.27307518635209, 43.00911265836428], [-81.27306478767821, 43.00913105586236]], "type": "LineString"}, "id": "10", "properties": {"length_m": 2.21, "name": "East Entry Link", "type": "Corridor Centerline"}, "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+            geo_json_0f724e931856f33c06f36b899116a074.addTo(map_62e4f79298861ebaa5e2fd95dada2e6a);
+        
+    
+        function geo_json_61498a0fa2ef0ff310967a470c0f9f91_pointToLayer(feature, latlng) {
+            var opts = {
+  "stroke": true,
+  "color": "#1b2631",
+  "weight": 3,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#1b2631",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 2,
+};
+            
+            return new L.CircleMarker(latlng, opts)
+        }
+
+        function geo_json_61498a0fa2ef0ff310967a470c0f9f91_onEachFeature(feature, layer) {
+
+            layer.on({
+            });
+        };
+        var geo_json_61498a0fa2ef0ff310967a470c0f9f91 = L.geoJson(null, {
+                onEachFeature: geo_json_61498a0fa2ef0ff310967a470c0f9f91_onEachFeature,
+            
+                pointToLayer: geo_json_61498a0fa2ef0ff310967a470c0f9f91_pointToLayer,
+            ...{
+}
+        });
+
+        function geo_json_61498a0fa2ef0ff310967a470c0f9f91_add (data) {
+            geo_json_61498a0fa2ef0ff310967a470c0f9f91
+                .addData(data);
+        }
+            geo_json_61498a0fa2ef0ff310967a470c0f9f91_add({"bbox": [-81.2735744377392, 43.00815856654381, -81.27295520301028, 43.00911457224123], "features": [{"bbox": [-81.2735744377392, 43.00820107527122, -81.2735744377392, 43.00820107527122], "geometry": {"coordinates": [-81.2735744377392, 43.00820107527122], "type": "Point"}, "id": "0", "properties": {"distance_to_network_m": 1.92, "linked_room": "Workshop", "name": "Door - Workshop", "type": "Door"}, "type": "Feature"}, {"bbox": [-81.27352805409876, 43.0081950731229, -81.27352805409876, 43.0081950731229], "geometry": {"coordinates": [-81.27352805409876, 43.0081950731229], "type": "Point"}, "id": "1", "properties": {"distance_to_network_m": 1.92, "linked_room": "Tech Office", "name": "Door - Tech Office", "type": "Door"}, "type": "Feature"}, {"bbox": [-81.27348964265339, 43.00819010257959, -81.27348964265339, 43.00819010257959], "geometry": {"coordinates": [-81.27348964265339, 43.00819010257959], "type": "Point"}, "id": "2", "properties": {"distance_to_network_m": 1.92, "linked_room": "Video Editing Suite", "name": "Door - Video Editing Suite", "type": "Door"}, "type": "Feature"}, {"bbox": [-81.2734512312142, 43.008185132023385, -81.2734512312142, 43.008185132023385], "geometry": {"coordinates": [-81.2734512312142, 43.008185132023385], "type": "Point"}, "id": "3", "properties": {"distance_to_network_m": 1.92, "linked_room": "RF Staff A", "name": "Door - RF Staff A", "type": "Door"}, "type": "Feature"}, {"bbox": [-81.27355658196211, 43.00823496041138, -81.27355658196211, 43.00823496041138], "geometry": {"coordinates": [-81.27355658196211, 43.00823496041138], "type": "Point"}, "id": "4", "properties": {"distance_to_network_m": 2.04, "linked_room": "Film Library", "name": "Door - Film Library", "type": "Door"}, "type": "Feature"}, {"bbox": [-81.27350077661725, 43.00822773906571, -81.27350077661725, 43.00822773906571], "geometry": {"coordinates": [-81.27350077661725, 43.00822773906571], "type": "Point"}, "id": "5", "properties": {"distance_to_network_m": 2.04, "linked_room": "Film Viewing", "name": "Door - Film Viewing", "type": "Door"}, "type": "Feature"}, {"bbox": [-81.27346671362098, 43.00822333121798, -81.27346671362098, 43.00822333121798], "geometry": {"coordinates": [-81.27346671362098, 43.00822333121798], "type": "Point"}, "id": "6", "properties": {"distance_to_network_m": 2.04, "linked_room": "Comp Lab and Copier", "name": "Door - Comp Lab and Copier", "type": "Door"}, "type": "Feature"}, {"bbox": [-81.27344134756308, 43.00822004877158, -81.27344134756308, 43.00822004877158], "geometry": {"coordinates": [-81.27344134756308, 43.00822004877158], "type": "Point"}, "id": "7", "properties": {"distance_to_network_m": 2.04, "linked_room": "Storage 2.1", "name": "Door - Storage 2.1", "type": "Door"}, "type": "Feature"}, {"bbox": [-81.27338975755482, 43.00818595183988, -81.27338975755482, 43.00818595183988], "geometry": {"coordinates": [-81.27338975755482, 43.00818595183988], "type": "Point"}, "id": "8", "properties": {"distance_to_network_m": 0.96, "linked_room": "Masters North", "name": "Door - Masters North", "type": "Door"}, "type": "Feature"}, {"bbox": [-81.27332932286393, 43.00816067548101, -81.27332932286393, 43.00816067548101], "geometry": {"coordinates": [-81.27332932286393, 43.00816067548101], "type": "Point"}, "id": "9", "properties": {"distance_to_network_m": 0.109, "linked_room": "Masters South", "name": "Door - Masters South", "type": "Door"}, "type": "Feature"}, {"bbox": [-81.27323538713424, 43.00816597561801, -81.27323538713424, 43.00816597561801], "geometry": {"coordinates": [-81.27323538713424, 43.00816597561801], "type": "Point"}, "id": "10", "properties": {"distance_to_network_m": 0.96, "linked_room": "Sprinkler Room", "name": "Door - Sprinkler Room", "type": "Door"}, "type": "Feature"}, {"bbox": [-81.27317813240275, 43.00815856654381, -81.27317813240275, 43.00815856654381], "geometry": {"coordinates": [-81.27317813240275, 43.00815856654381], "type": "Point"}, "id": "11", "properties": {"distance_to_network_m": 0.96, "linked_room": "PhD Office 6.3", "name": "Door - PhD Office 6.3", "type": "Door"}, "type": "Feature"}, {"bbox": [-81.27335110123971, 43.00823798525896, -81.27335110123971, 43.00823798525896], "geometry": {"coordinates": [-81.27335110123971, 43.00823798525896], "type": "Point"}, "id": "12", "properties": {"distance_to_network_m": 3.6, "linked_room": "Elevator A", "name": "Entry - Elevator A", "type": "Stair Entry"}, "type": "Feature"}, {"bbox": [-81.27333321044499, 43.00831244894374, -81.27333321044499, 43.00831244894374], "geometry": {"coordinates": [-81.27333321044499, 43.00831244894374], "type": "Point"}, "id": "13", "properties": {"distance_to_network_m": 1.953, "linked_room": "RF Staff B", "name": "Door - RF Staff B", "type": "Door"}, "type": "Feature"}, {"bbox": [-81.27329615200087, 43.008248972462084, -81.27329615200087, 43.008248972462084], "geometry": {"coordinates": [-81.27329615200087, 43.008248972462084], "type": "Point"}, "id": "14", "properties": {"distance_to_network_m": 0.6, "linked_room": "Equipment Lending", "name": "Door - Equipment Lending", "type": "Door"}, "type": "Feature"}, {"bbox": [-81.27324879685852, 43.00829055705003, -81.27324879685852, 43.00829055705003], "geometry": {"coordinates": [-81.27324879685852, 43.00829055705003], "type": "Point"}, "id": "15", "properties": {"distance_to_network_m": 3.6, "linked_room": "Active Learning Space", "name": "Door - Active Learning Space", "type": "Door"}, "type": "Feature"}, {"bbox": [-81.27324240724435, 43.00831715121764, -81.27324240724435, 43.00831715121764], "geometry": {"coordinates": [-81.27324240724435, 43.00831715121764], "type": "Point"}, "id": "16", "properties": {"distance_to_network_m": 3.618, "linked_room": "Classroom 2.3", "name": "Door - Classroom 2.3", "type": "Door"}, "type": "Feature"}, {"bbox": [-81.27327618331314, 43.0083818482249, -81.27327618331314, 43.0083818482249], "geometry": {"coordinates": [-81.27327618331314, 43.0083818482249], "type": "Point"}, "id": "17", "properties": {"distance_to_network_m": 1.92, "linked_room": "Caretaker Storage", "name": "Door - Caretaker Storage", "type": "Door"}, "type": "Feature"}, {"bbox": [-81.2732498912489, 43.00844151424526, -81.2732498912489, 43.00844151424526], "geometry": {"coordinates": [-81.2732498912489, 43.00844151424526], "type": "Point"}, "id": "18", "properties": {"distance_to_network_m": 2.88, "linked_room": "ITS Block 1.6/1.8", "name": "Door - ITS Block 1.6/1.8", "type": "Door"}, "type": "Feature"}, {"bbox": [-81.27332524713934, 43.00835803417625, -81.27332524713934, 43.00835803417625], "geometry": {"coordinates": [-81.27332524713934, 43.00835803417625], "type": "Point"}, "id": "19", "properties": {"distance_to_network_m": 1.56, "linked_room": "ITS 1.11", "name": "Door - ITS 1.11", "type": "Door"}, "type": "Feature"}, {"bbox": [-81.27330978787921, 43.00844103881717, -81.27330978787921, 43.00844103881717], "geometry": {"coordinates": [-81.27330978787921, 43.00844103881717], "type": "Point"}, "id": "20", "properties": {"distance_to_network_m": 1.92, "linked_room": "Central Stair", "name": "Entry - Central Stair", "type": "Stair Entry"}, "type": "Feature"}, {"bbox": [-81.27329266018198, 43.00849366444619, -81.27329266018198, 43.00849366444619], "geometry": {"coordinates": [-81.27329266018198, 43.00849366444619], "type": "Point"}, "id": "21", "properties": {"distance_to_network_m": 1.56, "linked_room": "BF Female WR", "name": "Door - BF Female WR", "type": "Door"}, "type": "Feature"}, {"bbox": [-81.27327988094387, 43.00854685278394, -81.27327988094387, 43.00854685278394], "geometry": {"coordinates": [-81.27327988094387, 43.00854685278394], "type": "Point"}, "id": "22", "properties": {"distance_to_network_m": 1.56, "linked_room": "BF Male WR", "name": "Door - BF Male WR", "type": "Door"}, "type": "Feature"}, {"bbox": [-81.2732686351961, 43.00859365851955, -81.2732686351961, 43.00859365851955], "geometry": {"coordinates": [-81.2732686351961, 43.00859365851955], "type": "Point"}, "id": "23", "properties": {"distance_to_network_m": 1.56, "linked_room": "Vending", "name": "Door - Vending", "type": "Door"}, "type": "Feature"}, {"bbox": [-81.27324943445791, 43.008505620305606, -81.27324943445791, 43.008505620305606], "geometry": {"coordinates": [-81.27324943445791, 43.008505620305606], "type": "Point"}, "id": "24", "properties": {"distance_to_network_m": 1.68, "linked_room": "Student Commons 8.4", "name": "Door - Student Commons 8.4", "type": "Door"}, "type": "Feature"}, {"bbox": [-81.27323026553282, 43.00858540280408, -81.27323026553282, 43.00858540280408], "geometry": {"coordinates": [-81.27323026553282, 43.00858540280408], "type": "Point"}, "id": "25", "properties": {"distance_to_network_m": 1.68, "linked_room": "Classroom 2.8", "name": "Door - Classroom 2.8", "type": "Door"}, "type": "Feature"}, {"bbox": [-81.2732016363256, 43.00868589791474, -81.2732016363256, 43.00868589791474], "geometry": {"coordinates": [-81.2732016363256, 43.00868589791474], "type": "Point"}, "id": "26", "properties": {"distance_to_network_m": 2.04, "linked_room": "Writing Lab", "name": "Door - Writing Lab", "type": "Door"}, "type": "Feature"}, {"bbox": [-81.27318442795865, 43.00876374044151, -81.27318442795865, 43.00876374044151], "geometry": {"coordinates": [-81.27318442795865, 43.00876374044151], "type": "Point"}, "id": "27", "properties": {"distance_to_network_m": 1.92, "linked_room": "Student Commons 8.10", "name": "Door - Student Commons 8.10", "type": "Door"}, "type": "Feature"}, {"bbox": [-81.27314100267644, 43.00879760727736, -81.27314100267644, 43.00879760727736], "geometry": {"coordinates": [-81.27314100267644, 43.00879760727736], "type": "Point"}, "id": "28", "properties": {"distance_to_network_m": 0.752, "linked_room": "Elevator B", "name": "Entry - Elevator B", "type": "Stair Entry"}, "type": "Feature"}, {"bbox": [-81.27323047944498, 43.00881467015648, -81.27323047944498, 43.00881467015648], "geometry": {"coordinates": [-81.27323047944498, 43.00881467015648], "type": "Point"}, "id": "29", "properties": {"distance_to_network_m": 2.76, "linked_room": "East Stair", "name": "Entry - East Stair", "type": "Stair Entry"}, "type": "Feature"}, {"bbox": [-81.27322940273777, 43.00875694669922, -81.27322940273777, 43.00875694669922], "geometry": {"coordinates": [-81.27322940273777, 43.00875694669922], "type": "Point"}, "id": "30", "properties": {"distance_to_network_m": 1.56, "linked_room": "Female WR East", "name": "Door - Female WR East", "type": "Door"}, "type": "Feature"}, {"bbox": [-81.27322262968646, 43.008785136513424, -81.27322262968646, 43.008785136513424], "geometry": {"coordinates": [-81.27322262968646, 43.008785136513424], "type": "Point"}, "id": "31", "properties": {"distance_to_network_m": 1.56, "linked_room": "Male WR East", "name": "Door - Male WR East", "type": "Door"}, "type": "Feature"}, {"bbox": [-81.27314663416341, 43.00887127592456, -81.27314663416341, 43.00887127592456], "geometry": {"coordinates": [-81.27314663416341, 43.00887127592456], "type": "Point"}, "id": "32", "properties": {"distance_to_network_m": 1.08, "linked_room": "Film Screening Room 1", "name": "Door - Film Screening Room 1", "type": "Door"}, "type": "Feature"}, {"bbox": [-81.27317156115323, 43.00903189821483, -81.27317156115323, 43.00903189821483], "geometry": {"coordinates": [-81.27317156115323, 43.00903189821483], "type": "Point"}, "id": "33", "properties": {"distance_to_network_m": 0.36, "linked_room": "Film Screening Room 2", "name": "Door - Film Screening Room 2", "type": "Door"}, "type": "Feature"}, {"bbox": [-81.2731192651589, 43.00887321845291, -81.2731192651589, 43.00887321845291], "geometry": {"coordinates": [-81.2731192651589, 43.00887321845291], "type": "Point"}, "id": "34", "properties": {"distance_to_network_m": 1.08, "linked_room": "Masters 4.4 West", "name": "Door - Masters 4.4 West", "type": "Door"}, "type": "Feature"}, {"bbox": [-81.27309881800208, 43.008958319755735, -81.27309881800208, 43.008958319755735], "geometry": {"coordinates": [-81.27309881800208, 43.008958319755735], "type": "Point"}, "id": "35", "properties": {"distance_to_network_m": 1.08, "linked_room": "Masters 4.4 East", "name": "Door - Masters 4.4 East", "type": "Door"}, "type": "Feature"}, {"bbox": [-81.27302332980932, 43.009023684805314, -81.27302332980932, 43.009023684805314], "geometry": {"coordinates": [-81.27302332980932, 43.009023684805314], "type": "Point"}, "id": "36", "properties": {"distance_to_network_m": 1.2, "linked_room": "Masters 4.4 SE", "name": "Door - Masters 4.4 SE", "type": "Door"}, "type": "Feature"}, {"bbox": [-81.27295520301028, 43.009014868816735, -81.27295520301028, 43.009014868816735], "geometry": {"coordinates": [-81.27295520301028, 43.009014868816735], "type": "Point"}, "id": "37", "properties": {"distance_to_network_m": 1.2, "linked_room": "Faculty Offices SW", "name": "Door - Faculty Offices SW", "type": "Door"}, "type": "Feature"}, {"bbox": [-81.27298347183606, 43.009037173263664, -81.27298347183606, 43.009037173263664], "geometry": {"coordinates": [-81.27298347183606, 43.009037173263664], "type": "Point"}, "id": "38", "properties": {"distance_to_network_m": 0.84, "linked_room": "Faculty Offices SE", "name": "Door - Faculty Offices SE", "type": "Door"}, "type": "Feature"}, {"bbox": [-81.27325648690241, 43.00905166262947, -81.27325648690241, 43.00905166262947], "geometry": {"coordinates": [-81.27325648690241, 43.00905166262947], "type": "Point"}, "id": "39", "properties": {"distance_to_network_m": 0.6, "linked_room": "Receiving", "name": "Door - Receiving", "type": "Door"}, "type": "Feature"}, {"bbox": [-81.27320068085336, 43.00904444113853, -81.27320068085336, 43.00904444113853], "geometry": {"coordinates": [-81.27320068085336, 43.00904444113853], "type": "Point"}, "id": "40", "properties": {"distance_to_network_m": 0.6, "linked_room": "Office 1.4", "name": "Door - Office 1.4", "type": "Door"}, "type": "Feature"}, {"bbox": [-81.27309112048971, 43.00905878143436, -81.27309112048971, 43.00905878143436], "geometry": {"coordinates": [-81.27309112048971, 43.00905878143436], "type": "Point"}, "id": "41", "properties": {"distance_to_network_m": 0.24, "linked_room": "High Voltage", "name": "Door - High Voltage", "type": "Door"}, "type": "Feature"}, {"bbox": [-81.27308369396734, 43.00911457224123, -81.27308369396734, 43.00911457224123], "geometry": {"coordinates": [-81.27308369396734, 43.00911457224123], "type": "Point"}, "id": "42", "properties": {"distance_to_network_m": 0.725, "linked_room": "East Entry Stair", "name": "Entry - East Entry Stair", "type": "Stair Entry"}, "type": "Feature"}, {"bbox": [-81.2735426924273, 43.00871577261189, -81.2735426924273, 43.00871577261189], "geometry": {"coordinates": [-81.2735426924273, 43.00871577261189], "type": "Point"}, "id": "43", "properties": {"distance_to_network_m": 0.36, "linked_room": "Masters 5.4 NW", "name": "Door - Masters 5.4 NW", "type": "Door"}, "type": "Feature"}, {"bbox": [-81.27354307942234, 43.00873282370655, -81.27354307942234, 43.00873282370655], "geometry": {"coordinates": [-81.27354307942234, 43.00873282370655], "type": "Point"}, "id": "44", "properties": {"distance_to_network_m": 0.72, "linked_room": "Faculty Office 5.2 A", "name": "Door - Faculty Office 5.2 A", "type": "Door"}, "type": "Feature"}, {"bbox": [-81.27353694547072, 43.00875835412126, -81.27353694547072, 43.00875835412126], "geometry": {"coordinates": [-81.27353694547072, 43.00875835412126], "type": "Point"}, "id": "45", "properties": {"distance_to_network_m": 0.72, "linked_room": "Faculty Office 5.2 B", "name": "Door - Faculty Office 5.2 B", "type": "Door"}, "type": "Feature"}, {"bbox": [-81.27353030035073, 43.008786012070026, -81.27353030035073, 43.008786012070026], "geometry": {"coordinates": [-81.27353030035073, 43.008786012070026], "type": "Point"}, "id": "46", "properties": {"distance_to_network_m": 0.72, "linked_room": "Faculty Office 5.2 C", "name": "Door - Faculty Office 5.2 C", "type": "Door"}, "type": "Feature"}, {"bbox": [-81.27355997912161, 43.008835371384514, -81.27355997912161, 43.008835371384514], "geometry": {"coordinates": [-81.27355997912161, 43.008835371384514], "type": "Point"}, "id": "47", "properties": {"distance_to_network_m": 1.152, "linked_room": "North Stair", "name": "Entry - North Stair", "type": "Stair Entry"}, "type": "Feature"}, {"bbox": [-81.27352466734784, 43.00883080200561, -81.27352466734784, 43.00883080200561], "geometry": {"coordinates": [-81.27352466734784, 43.00883080200561], "type": "Point"}, "id": "48", "properties": {"distance_to_network_m": 0.322, "linked_room": "Office 5.1", "name": "Door - Office 5.1", "type": "Door"}, "type": "Feature"}, {"bbox": [-81.27350775449185, 43.00881764506229, -81.27350775449185, 43.00881764506229], "geometry": {"coordinates": [-81.27350775449185, 43.00881764506229], "type": "Point"}, "id": "49", "properties": {"distance_to_network_m": 0.48, "linked_room": "Masters 5.4 NE", "name": "Door - Masters 5.4 NE", "type": "Door"}, "type": "Feature"}, {"bbox": [-81.27351391599797, 43.008714242581945, -81.27351391599797, 43.008714242581945], "geometry": {"coordinates": [-81.27351391599797, 43.008714242581945], "type": "Point"}, "id": "50", "properties": {"distance_to_network_m": 0.24, "linked_room": "Female WR North", "name": "Door - Female WR North", "type": "Door"}, "type": "Feature"}, {"bbox": [-81.27351891249432, 43.008758762730444, -81.27351891249432, 43.008758762730444], "geometry": {"coordinates": [-81.27351891249432, 43.008758762730444], "type": "Point"}, "id": "51", "properties": {"distance_to_network_m": 0.72, "linked_room": "Male WR North", "name": "Door - Male WR North", "type": "Door"}, "type": "Feature"}, {"bbox": [-81.27351778810016, 43.00867635424224, -81.27351778810016, 43.00867635424224], "geometry": {"coordinates": [-81.27351778810016, 43.00867635424224], "type": "Point"}, "id": "52", "properties": {"distance_to_network_m": 3.96, "linked_room": "Elevator C", "name": "Entry - Elevator C", "type": "Stair Entry"}, "type": "Feature"}, {"bbox": [-81.27346011288714, 43.0087017961647, -81.27346011288714, 43.0087017961647], "geometry": {"coordinates": [-81.27346011288714, 43.0087017961647], "type": "Point"}, "id": "53", "properties": {"distance_to_network_m": 0.36, "linked_room": "Faculty Office 5.2 West", "name": "Door - Faculty Office 5.2 West", "type": "Door"}, "type": "Feature"}, {"bbox": [-81.27340938038097, 43.00869523126392, -81.27340938038097, 43.00869523126392], "geometry": {"coordinates": [-81.27340938038097, 43.00869523126392], "type": "Point"}, "id": "54", "properties": {"distance_to_network_m": 0.36, "linked_room": "PhD 5.3 W1", "name": "Door - PhD 5.3 W1", "type": "Door"}, "type": "Feature"}, {"bbox": [-81.27331878664685, 43.008683508170854, -81.27331878664685, 43.008683508170854], "geometry": {"coordinates": [-81.27331878664685, 43.008683508170854], "type": "Point"}, "id": "55", "properties": {"distance_to_network_m": 0.36, "linked_room": "PhD 5.3 W2", "name": "Door - PhD 5.3 W2", "type": "Door"}, "type": "Feature"}, {"bbox": [-81.27345082072422, 43.00870936845982, -81.27345082072422, 43.00870936845982], "geometry": {"coordinates": [-81.27345082072422, 43.00870936845982], "type": "Point"}, "id": "56", "properties": {"distance_to_network_m": 0.6, "linked_room": "PhD 5.3 E1", "name": "Door - PhD 5.3 E1", "type": "Door"}, "type": "Feature"}, {"bbox": [-81.27338269421139, 43.00870055272522, -81.27338269421139, 43.00870055272522], "geometry": {"coordinates": [-81.27338269421139, 43.00870055272522], "type": "Point"}, "id": "57", "properties": {"distance_to_network_m": 0.6, "linked_room": "PhD 5.3 E2", "name": "Door - PhD 5.3 E2", "type": "Door"}, "type": "Feature"}, {"bbox": [-81.27331311821843, 43.00869154937991, -81.27331311821843, 43.00869154937991], "geometry": {"coordinates": [-81.27331311821843, 43.00869154937991], "type": "Point"}, "id": "58", "properties": {"distance_to_network_m": 0.6, "linked_room": "PhD 5.3 E3", "name": "Door - PhD 5.3 E3", "type": "Door"}, "type": "Feature"}, {"bbox": [-81.2732402651656, 43.008711736618714, -81.2732402651656, 43.008711736618714], "geometry": {"coordinates": [-81.2732402651656, 43.008711736618714], "type": "Point"}, "id": "59", "properties": {"distance_to_network_m": 1.56, "linked_room": "PhD 5.3 E4", "name": "Door - PhD 5.3 E4", "type": "Door"}, "type": "Feature"}], "type": "FeatureCollection"});
+        geo_json_61498a0fa2ef0ff310967a470c0f9f91.setStyle(function(feature) {return feature.properties.style;});
+
+        
+    
+    geo_json_61498a0fa2ef0ff310967a470c0f9f91.bindTooltip(
+    function(layer){
+    let div = L.DomUtil.create('div');
+    
+    let handleObject = feature => {
+        if (feature === null) {
+            return '';
+        } else if (typeof(feature)=='object') {
+            return JSON.stringify(feature);
+        } else {
+            return feature;
+        }
+    }
+    let fields = ["name", "type"];
+    let aliases = ["point", "type"];
+    let table = '<table>' +
+        String(
+        fields.map(
+        (v,i)=>
+        `<tr>
+            <th>${aliases[i]}</th>
+            
+            <td>${handleObject(layer.feature.properties[v])}</td>
+        </tr>`).join(''))
+    +'</table>';
+    div.innerHTML=table;
+    
+    return div
+    }
+    ,{
+  "sticky": true,
+  "className": "foliumtooltip",
+});
+                     
+    
+            geo_json_61498a0fa2ef0ff310967a470c0f9f91.addTo(map_62e4f79298861ebaa5e2fd95dada2e6a);
+        
+    
+            var layer_control_befd517c4947df88a159c11dfc2457c4_layers = {
+                base_layers : {
+                    "openstreetmap" : tile_layer_f0a4cb7c7a32a594c009e98b0a4a0f96,
+                },
+                overlays :  {
+                    "building footprint" : geo_json_fcf32bdc05a568260b081bcb4a2b0c86,
+                    "rooms" : geo_json_d1bb3fca33b8171125d7566559803297,
+                    "corridors" : geo_json_994ac116f11bc50c37298235e9329b14,
+                    "network" : geo_json_0f724e931856f33c06f36b899116a074,
+                    "doors" : geo_json_61498a0fa2ef0ff310967a470c0f9f91,
+                },
+            };
+            let layer_control_befd517c4947df88a159c11dfc2457c4 = L.control.layers(
+                layer_control_befd517c4947df88a159c11dfc2457c4_layers.base_layers,
+                layer_control_befd517c4947df88a159c11dfc2457c4_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": false,
+  "autoZIndex": true,
+}
+            ).addTo(map_62e4f79298861ebaa5e2fd95dada2e6a);
+
+        
+</script>
+</html>

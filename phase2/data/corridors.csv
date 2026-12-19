@@ -1,0 +1,10 @@
+name,code,category,zone,geometry_px
+West Hall,,Circulation,Circulation,"POLYGON ((125 470, 262 470, 262 530, 125 530, 125 470))"
+Main Corridor,,Circulation,Circulation,"POLYGON ((262 468, 735 468, 735 497, 262 497, 262 468))"
+East Corridor,,Circulation,Circulation,"POLYGON ((708 497, 735 497, 735 505, 1000 505, 1000 523, 735 523, 735 530, 708 530, 708 497))"
+West Wing Corridor,,Circulation,Circulation,"POLYGON ((122 300, 153 300, 153 470, 122 470, 122 300))"
+West Service Corridor,,Circulation,Circulation,"POLYGON ((128 530, 142 530, 142 625, 128 625, 128 530))"
+North Wing Corridor,,Circulation,Circulation,"POLYGON ((588 268, 598 268, 598 470, 588 470, 588 268))"
+North Upper Corridor,,Circulation,Circulation,"POLYGON ((590 262, 700 262, 700 272, 590 272, 590 262))"
+SE Wing Corridor,,Circulation,Circulation,"POLYGON ((938 523, 952 523, 952 640, 938 640, 938 523))"
+East Service Corridor,,Circulation,Circulation,"POLYGON ((925 385, 933 385, 933 514, 925 514, 925 385))"

@@ -1,0 +1,17 @@
+# --- personal files and submission packages: never commit ---
+*Zeyad*
+*Refaey*
+*692300066*
+*_Assignment1.zip
+phase1/report/
+phase2/report/
+
+# --- Python / Jupyter ---
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+
+# --- scratch ---
+*.log
+.env
