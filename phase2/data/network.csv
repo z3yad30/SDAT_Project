@@ -1,0 +1,12 @@
+name,type,geometry_px
+Main Spine,Corridor Centerline,"LINESTRING (136 500, 262 500, 262 481, 722 481, 722 514, 1010 514)"
+West Wing Branch,Corridor Centerline,"LINESTRING (136 500, 136 310)"
+West Service Branch,Corridor Centerline,"LINESTRING (136 500, 136 615)"
+Tunnel Link,Corridor Centerline,"LINESTRING (136 500, 75 490)"
+North Wing Branch,Corridor Centerline,"LINESTRING (593 481, 593 268, 700 268)"
+North Exit Link,Corridor Centerline,"LINESTRING (700 268, 684 214)"
+SE Wing Branch,Corridor Centerline,"LINESTRING (945 514, 945 640)"
+East Service Branch,Corridor Centerline,"LINESTRING (928 514, 928 385)"
+BF Entry South Link,Corridor Centerline,"LINESTRING (722 514, 718 552)"
+BF Entry NW Link,Corridor Centerline,"LINESTRING (136 310, 146 288)"
+East Entry Link,Corridor Centerline,"LINESTRING (1010 514, 1028 518)"
